@@ -5,7 +5,7 @@ export const announcementConfig: AnnouncementConfig = {
 	title: "近期状态",
 
 	// 公告内容
-	content: "8.19: 最近项目又在摸鱼，牧濑红莉栖我来啦！",
+	content: "12.14: 最近要struggle项目啦，和好朋友一起做似乎会很不错？",
 
 	// 是否允许用户关闭公告
 	closable: false,
